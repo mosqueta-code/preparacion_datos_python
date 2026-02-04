@@ -1,0 +1,11 @@
+ID,Edad,Total_compras,Monto_total,Nombre,Ciudad,Provincia,Ticket_promedio,Segmento_ticket,Nivel_monto
+1,56,7,3199,Ana,Buenos Aires,Ciudad de Buenos Aires,457.0,Grande,Alto
+2,46,4,1348,Luis,Córdoba,Córdoba,337.0,Pequeño,Bajo
+3,32,3,1287,Carlos,Rosario,Santa Fe,429.0,Grande,Bajo
+4,60,7,3437,Marta,Godoy Cruz,Mendoza,491.0,Grande,Alto
+5,25,7,3409,Jorge,La Plata,Buenos Aires,487.0,Grande,Alto
+6,38,2,640,Lucía,Salta,Salta,320.0,Pequeño,Bajo
+7,56,5,2300,Pedro,San Miguel de Tucumán,Tucumán,460.0,Grande,Medio
+8,36,4,1428,Sofía,Santa Fe,Santa Fe,357.0,Medio,Bajo
+9,40,1,321,Diego,Neuquén,Neuquén,321.0,Pequeño,Bajo
+10,28,7,2716,Valentina,Bahía Blanca,Buenos Aires,388.0,Medio,Medio
